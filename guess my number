@@ -1,0 +1,27 @@
+import java.util.Scanner;
+public class Mini_project1{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);//input
+        int myNum = (int)(Math.random()*100);//formula and we use 100 bcz my no. i b/w 1 to 100
+        int userNumber = 0;//0 se start hoga
+        do{
+            System.out.println("guess my number : ");//guess krne ko bolenge
+            userNumber = sc.nextInt();
+            if(userNumber == myNum){ // agr use ka no. equal hua hmare uthae random no. se
+                System.out.println("woohooo... correct number!"); //then print this
+            }
+            else if(userNumber > myNum){ //agr bda hua
+                System.out.println("oops...your number is too large than my number");
+            }else{ //agr shota hua
+                System.out.println("oops...your number is too small");
+            } 
+        }
+            while (userNumber >= 0); // jb tk user no. 0 se bda hoga ya correct nhi hota tb tk loop chlega
+                System.out.println("my number was :");
+                System.out.println(myNum); //then print my no.
+            
+        
+
+
+    }
+}
